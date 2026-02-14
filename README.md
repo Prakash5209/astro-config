@@ -1,34 +1,61 @@
-# AstroNvim Template
+# AstroNvim Custom Config
 
-**NOTE:** This is for AstroNvim v5+
+A minimal and practical **AstroNvim v5** configuration with a few personal tweaks for a clean, fast, and distraction-free coding experience.
 
-A template for getting started with [AstroNvim](https://github.com/AstroNvim/AstroNvim)
+## ✨ Features
+
+- Default **VSCode theme (dark)**
+- Additional themes: **Nord** and **Sonokai**
+- Lightweight and performance-focused
+- Clean UI with minimal distractions
+- Ready to use out of the box
 
 ## 🛠️ Installation
 
-#### Make a backup of your current nvim and shared folder
+### 1. Backup your existing Neovim setup
 
-```shell
+```bash
 mv ~/.config/nvim ~/.config/nvim.bak
 mv ~/.local/share/nvim ~/.local/share/nvim.bak
 mv ~/.local/state/nvim ~/.local/state/nvim.bak
 mv ~/.cache/nvim ~/.cache/nvim.bak
 ```
 
-#### Create a new user repository from this template
+### 2. Clone this configuration
 
-Press the "Use this template" button above to create a new repository to store your user configuration.
-
-You can also just clone this repository directly if you do not want to track your user configuration in GitHub.
-
-#### Clone the repository
-
-```shell
+```bash
 git clone https://github.com/Prakash5209/astro-config ~/.config/nvim
 ```
 
-#### Start Neovim
+### 3. Start Neovim
 
-```shell
+```bash
 nvim
 ```
+
+Plugins will install automatically on the first launch.
+
+## 🎨 Themes
+
+Default theme: **VSCode**
+
+You can switch themes anytime inside Neovim:
+
+```
+:colorscheme vscode
+:colorscheme nord
+:colorscheme sonokai
+```
+
+## ⚡ Philosophy
+
+- Minimal configuration  
+- Fast startup  
+- Practical defaults  
+- Easy to extend  
+
+Customize it further based on your workflow.
+
+---
+
+Feel free to fork and modify this setup for your own needs.
